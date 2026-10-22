@@ -1,11 +1,11 @@
 # Babel Player
 
-[![Sponsor](https://img.shields.io/github/sponsors/trackdubllc?label=Sponsor&logo=GitHub)](https://github.com/sponsors/trackdubllc)
-[![CI](https://github.com/trackdubllc/Babel-Player-Alpha/actions/workflows/ci.yml/badge.svg)](https://github.com/trackdubllc/Babel-Player-Alpha/actions/workflows/ci.yml)
-[![GitHub Release](https://img.shields.io/github/v/release/trackdubllc/Babel-Player-Alpha)](https://github.com/trackdubllc/Babel-Player-Alpha/releases/latest)
+[![Sponsor](https://img.shields.io/github/sponsors/mesalimllc?label=Sponsor&logo=GitHub)](https://github.com/sponsors/mesalimllc)
+[![CI](https://github.com/mesalimllc/Babel-Player-Alpha/actions/workflows/ci.yml/badge.svg)](https://github.com/mesalimllc/Babel-Player-Alpha/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/mesalimllc/Babel-Player-Alpha)](https://github.com/mesalimllc/Babel-Player-Alpha/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows-blue)](#requirements)
 [![.NET](https://img.shields.io/badge/.NET-10.0-purple)](https://dotnet.microsoft.com/)
-[![License](https://img.shields.io/github/license/trackdubllc/Babel-Player-Alpha)](LICENSE)
+[![License](https://img.shields.io/github/license/mesalimllc/Babel-Player-Alpha)](LICENSE)
 
 **Babel Player is a Windows desktop dubbing workstation built with .NET 10 and Avalonia 12. It takes local media through transcript, translation, per-segment TTS, preview, and export with explicit CPU, GPU, and cloud routing.**
 
@@ -118,7 +118,7 @@ Babel Player is not a subtitle editor with AI bolted on. The core workflow is:
 
 ### Releases
 
-Download one of the Windows release artifacts from [GitHub Releases](https://github.com/trackdubllc/Babel-Player-Alpha/releases/latest):
+Download one of the Windows release artifacts from [GitHub Releases](https://github.com/mesalimllc/Babel-Player-Alpha/releases/latest):
 
 - x64 installer: `Babel-Player-*-win-x64-setup.exe`
 - x64 portable ZIP: `Babel-Player-*-win-x64-portable.zip`
@@ -162,7 +162,7 @@ Typical workflow:
 ### Build
 
 ```powershell
-git clone https://github.com/trackdubllc/Babel-Player-Alpha.git
+git clone https://github.com/mesalimllc/Babel-Player-Alpha.git
 cd Babel-Player
 pwsh ./scripts/fetch-win-native-deps.ps1
 dotnet build Babel-Player.sln

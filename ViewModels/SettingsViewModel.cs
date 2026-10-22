@@ -876,7 +876,7 @@ public sealed partial class SettingsViewModel : ViewModelBase, IDisposable
     {
         try
         {
-            const string sponsorsUrl = "https://github.com/sponsors/trackdubllc";
+            const string sponsorsUrl = "https://github.com/sponsors/mesalimllc";
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
             {
                 FileName = sponsorsUrl,

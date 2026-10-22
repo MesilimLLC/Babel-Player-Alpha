@@ -9,7 +9,7 @@
 Babel Player (`BabelPlayer.csproj`, .NET 10 + Avalonia 12) is a Windows desktop
 AI-dubbing workstation: load media → transcribe → (diarize) → translate → per-segment
 TTS → preview → export (SRT/MP3/MP4). Public alpha at
-**https://github.com/trackdubllc/Babel-Player-Alpha** (org: `trackdubllc`).
+**https://github.com/mesalimllc/Babel-Player-Alpha** (org at the time: `trackdubllc`).
 Local checkout: `D:\Dev\Babel-Player-Proto` (folder rename to match GitHub was
 skipped — a live handle blocks it; cosmetic only, nothing references the path).
 
@@ -129,7 +129,7 @@ Docs map: `AGENTS.md` → `docs/AI-CONTEXT.md` → `docs/architecture.md` →
 
 - WinUI-era TrackDub (closest-to-finished ancestor, working voice cloning):
   tag `winui-final` (= `d44b61e8`) in `D:\Dev\Trackdub-Monorepo-Archive`
-  (+ GitHub `trackdubllc/Trackdub-Monorepo-Archive`).
+  (+ GitHub `mesalimllc/Trackdub-Monorepo-Archive`).
 - TrackDub ONNX engines to port from: `D:\Dev\Trackdub_Workspace\Trackdub\src\Trackdub.Inference.Onnx`
   (Chatterbox done; CosyVoice/Qwen3/SortFormer/Whisper next).
 - User's HF inventory (`tonythethompson`, 34 models) already holds nearly all needed
